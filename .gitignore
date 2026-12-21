@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+server/data/*.json
+server/data/*.tmp
+YieldMatrix_QA_Task_Allocation_Final_04_Dec_2026.pdf
+
